@@ -20,6 +20,8 @@
 
 # Binary files
 *.blob binary
+*.class binary
+*.dat binary
 *.gif binary
 *.jar binary
 *.jpg binary
